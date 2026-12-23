@@ -57,6 +57,10 @@ npm start
 | `src/components/Explore.tsx` | Q&A and interactive examples |
 | `public/` | Published résumé, project images, optimized portrait and sharing card |
 
-Vercel builds the site with `npm run build`. The metadata helper uses the Vercel production domain by default. Set `SITE_URL` to an absolute HTTPS URL when using a custom domain.
+## Deployment
+
+Vercel builds the site with `npm run build`. The [production site](https://mani-bharathi-portfolio-six.vercel.app) tracks `main` through the GitHub integration. Use a feature branch for a preview before merging changes.
+
+The metadata helper uses the Vercel production domain by default. Set `SITE_URL` to an absolute HTTPS URL when using a custom domain. After changing domains, check the [sitemap](https://mani-bharathi-portfolio-six.vercel.app/sitemap.xml) and [sharing image](https://mani-bharathi-portfolio-six.vercel.app/social.png).
 
 The avatar, résumé and personal details belong to Mani Bharathi V. Replace them with your own assets before publishing a fork.
