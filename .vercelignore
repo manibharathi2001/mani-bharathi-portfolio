@@ -1,0 +1,14 @@
+private/
+docs/
+**/.thumbnails/
+.git/
+*.tgz
+*.zip
+*.blend
+*.blend1
+/*.jpeg
+/*.jpg
+/*.png
+/*.pdf
+*.tsbuildinfo
+.env*

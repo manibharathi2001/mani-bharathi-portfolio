@@ -1,0 +1,98 @@
+.reading {position:absolute; inset:auto 0 -1px; height:2px; background:linear-gradient(90deg,#487aff,#86d7ff); transform:scaleX(0); transform-origin:left}
+.certs a:hover svg,.socials a:hover svg {color:#9bc2ff}
+.guide:not(.docked) .art:has(img:not([hidden])) {cursor:default}
+@media(prefers-reduced-motion:no-preference) {
+  .awards li,.certs li {transition:background-color .25s,border-color .25s}
+  .awards li:hover {border-color:#7a9ff3}
+  .awards li svg,.compass g,.story-link svg,.links a svg {transition:transform .3s ease}
+  .awards li:hover svg {color:#ffcb7d;transform:rotate(-12deg) scale(1.2)}
+  .compass g {transform-origin:110px 110px;transform:rotate(36deg)}
+  .current-build:hover .compass g {transform:rotate(64deg)}
+  .story-link:hover svg {transform:translateX(4px)}
+  .links a:hover svg {transform:translate(2px,-2px)}
+}
+.guide:not(.docked) figcaption {display:flex; justify-content:center; gap:10px}
+.guide:not(.docked) .art {touch-action:pan-y pinch-zoom; cursor:grab; user-select:none}
+.guide:not(.docked) .art:active {cursor:grabbing}
+.art img {pointer-events:none}
+.guide:not(.docked)::before {
+  content:""; position:absolute; inset:4% 1% 13%; border-radius:50%;
+  background:radial-gradient(circle at 53% 40%, #5787ff48, #3659c41c 56%, transparent 73%);
+  border:1px solid #6899ff27; box-shadow:0 0 70px #4372eb14;
+}
+.orbit {position:absolute; inset:0 0 44px; pointer-events:none}
+.orbit::before,.orbit::after {
+  content:""; position:absolute; inset:2% -1%; border-radius:50%; border:1px dashed #86aaff36;
+  mask-image:linear-gradient(black 55%,transparent 95%);
+}
+.orbit::after {inset:10% 7%; border-style:solid; border-color:#ffffff12; mask-image:linear-gradient(100deg,black,transparent 24% 76%,black)}
+.satellite {position:absolute; z-index:1; gap:8px; min-height:44px; padding:0 13px; background:#101626ef; border:1px solid #647eac72; border-radius:14px; font-weight:650; font-size:13px; box-shadow:0 12px 32px #03051066; pointer-events:auto}
+.satellite:hover,.satellite:focus-visible {border-color:var(--tone); box-shadow:0 0 30px color-mix(in srgb,var(--tone) 18%,transparent)}
+.satellite svg {color:var(--tone)}
+.s0 {left:0;top:20%;--tone:#9aafff}
+.s1 {right:0;top:36%;--tone:#68e2d4}
+.s2 {left:2%;top:65%;--tone:#e8acff}
+.ask,.try {background:#1c3162; border-color:#4966a1; color:#eaf1ff}
+.docked .ask span {display:none}
+.try {min-height:42px; border-radius:10px; padding:0 13px; gap:8px}
+.links {gap:10px 17px}
+.project .links {margin-top:12px}
+.study .links {margin:22px 0}
+html:has(dialog[open]) {overflow:hidden}
+dialog {width:min(94vw,570px); max-height:90dvh; color:#f3f6ff; margin:auto; border-radius:22px; border:1px solid #3a4866; background:linear-gradient(145deg,#172340,#0f1420 45%); box-shadow:0 32px 120px #000b; overscroll-behavior:contain}
+dialog::backdrop {background:#030711bd; backdrop-filter:blur(9px)}
+.explorer {padding:clamp(20px,4vw,36px)}
+.explorer button {min-height:44px; border-radius:12px; gap:7px}
+.explorer .close {float:right; width:44px; margin:-6px -6px 8px 6px}
+.explorer small {display:block; color:#9dbdff; font:500 11px/1.6 var(--font-mono); letter-spacing:.07em; text-transform:uppercase}
+.explorer h2 {font-size:clamp(28px,5vw,42px); margin:12px 0 24px; line-height:1.12}
+.explorer p {line-height:1.6; font-size:15px; color:#d6def1}
+.answer,.sample,.reader {border:1px solid #314162; padding:18px; border-radius:16px; background:#101b32}
+.answer {display:flex; align-items:flex-start; gap:14px}
+.answer img {border-radius:50%; background:#294681; width:60px; height:60px; flex:none}
+.choices,.example-actions,.example-actions a {display:flex; flex-wrap:wrap; gap:9px; align-items:center}
+.choices {margin:18px 0}
+.choices button {padding:9px 14px; text-align:left; font-size:14px; font-weight:600}
+.choices [aria-pressed=true] {background:#233c76; border-color:#7097fa}
+.questions {display:grid}
+.questions button {justify-content:flex-start}
+.example label {display:block; font-weight:650; font-size:14px; margin-top:18px}
+.example input {width:100%; background:#080d17; border:1px solid #3b4a68; border-radius:10px; padding:12px; margin-top:6px; color:white; font-weight:500}
+.sample {margin-top:18px; overflow-wrap:anywhere; white-space:pre-wrap}
+.sample p,.reader p {margin-top:10px}
+.sample .choices {margin-bottom:0}
+.reader {margin-top:14px; background:#0a0e18}
+pre.sample {font-size:13px; background:#080d17; color:#a0ecd6}
+.headline {font-size:26px; padding:32px; text-align:center; color:white; letter-spacing:-.04em}
+.example-actions {margin-top:24px; border-top:1px solid #303b50; padding-top:18px; font-size:14px}
+.example-actions a {margin-right:auto; color:#a9c6ff; min-height:44px; font-weight:700}
+.example-actions button {width:44px}
+.example-actions span {font:12px var(--font-mono)}
+@media(max-width:1100px) {
+  .satellite span {display:none}
+  .docked figcaption {gap:7px}
+  .docked .cue {gap:5px; font-size:10px; letter-spacing:.01em}
+}
+@media(max-width:959px) {
+  .docked .ask {margin-left:auto}
+  .docked figcaption {margin-left:4px}
+}
+@media(max-width:480px) {
+  .answer {display:block}
+  .answer img {width:46px;height:46px; margin-bottom:10px}
+  .sample,.answer,.reader {padding:13px}
+  .choices button {font-size:13px; padding:8px 11px}
+  .example-actions {gap:6px}
+  .explorer small {font-size:10px}
+  .s2 {left:0}
+}
+@media(prefers-reduced-motion:no-preference) {
+  dialog[open],.answer p,.example,.sample p,.reader p {animation:lift .26s ease-out}
+  @keyframes lift {from {opacity:.2; transform:translateY(8px)}}
+  .satellite:hover {transform:translateY(-4px) scale(1.04)}
+  .guide:not(.docked) .satellite {transition:transform .25s, border-color .25s, box-shadow .25s}
+  @supports (animation-timeline:view()) {
+    .project,.awards li,.current-build,.bio section {animation:reveal-card linear both;animation-timeline:view();animation-range:entry 0% entry 26%}
+    @keyframes reveal-card {from {translate:0 18px} to {translate:0 0}}
+  }
+}

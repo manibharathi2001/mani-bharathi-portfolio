@@ -1,0 +1,31 @@
+{
+  "name": "mani-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist-mono": "^5",
+    "@fontsource-variable/manrope": "^5",
+    "@react-three/fiber": "^9.8.2",
+    "@types/three": "^0.188.0",
+    "lucide-react": "latest",
+    "next": "^16.5.3",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-icons": "^5.7.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "postcss": "^8",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
